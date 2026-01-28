@@ -18,7 +18,9 @@
 
 ## 🎯 What is GenOrchestrator?
 
-GenOrchestrator is a production-ready orchestration layer that sits between your applications and multiple GenAI providers (OpenAI, Anthropic, Google). It provides a unified API interface, automatic failover, cost optimization, and enterprise features while giving you full control over your infrastructure.
+GenOrchestrator is a orchestration layer designed for production use that sits between your applications and multiple GenAI providers (OpenAI, Anthropic, Google). It provides a unified API interface, automatic failover, cost optimization, and enterprise features while giving you full control over your infrastructure.
+
+The platform is designed around extensible provider adapters, policy-driven routing, and operational transparency suitable for enterprise environments.
 
 ### Why Use GenOrchestrator?
 
@@ -272,16 +274,18 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Uses [SQLAlchemy](https://www.sqlalchemy.org/) for database operations
 - Inspired by the need for vendor-agnostic AI orchestration
 
-## ⚠️ AI-Assisted Development Disclaimer
+## ⚠️ AI-Assisted Development Disclosure
 
-This project was developed with the assistance of AI tools (including Cursor). While every effort has been made to ensure code quality and correctness, AI-generated code may contain errors, bugs, or security vulnerabilities. Please:
+This project was developed using AI-assisted tools (including Cursor) as a productivity aid during implementation.
 
-- Review all code before using in production
-- Test thoroughly in your environment
-- Report any issues you encounter
-- Contribute improvements and fixes
+All system architecture, provider abstractions, routing logic, validation mechanisms, and final code review were designed, verified, and owned by the project maintainer. 
 
-**Use at your own risk.** The maintainers are not responsible for any issues arising from the use of this software.
+As with any open-source software, users are encouraged to:
+- Review the code before deploying to production
+- Perform thorough testing in their own environments
+- Report issues and contribute improvements
+
+This software is provided “as is,” without warranty of any kind.
 
 ## ⭐ Star History
 
